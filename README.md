@@ -1,5 +1,7 @@
 # Ezkiel Notch 🦁
 
+[![Powered by Ezkielyna API](https://ezkielyna.store/badge/powered-by-ezkielyna.svg)](https://ezkielyna.store/)
+
 **A living notch for your Mac (and now your Windows PC), made for [ezkielyna.store](https://ezkielyna.store/notch).**
 Ezkiel the lion lives in your MacBook's notch. Hover (or click) and it opens into a small workspace where every feature has its own name and colour: **Den, Hunt, Scratch, Purr, Stash, Oasis**, plus small **Whiskers** notifications beside the camera. Native SwiftUI + AppKit, macOS 13+, universal (Apple Silicon + Intel). Free and open source (Apache-2.0).
 
